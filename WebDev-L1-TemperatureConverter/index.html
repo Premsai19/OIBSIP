@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ThermoConvert Pro — Interactive Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <main class="converter-card">
+      <!-- Header -->
+      <header class="card-header">
+        <div class="header-icon">🌡️</div>
+        <h1 class="card-title">ThermoConvert <span class="highlight">Pro</span></h1>
+        <p class="card-subtitle">
+          Precision temperature calculation between Celsius, Fahrenheit, and Kelvin with absolute zero verification.
+        </p>
+      </header>
+
+      <!-- Input Controls Section -->
+      <section class="converter-body">
+        <div class="input-row">
+          <div class="form-group flex-2">
+            <label for="tempInput">Temperature Value</label>
+            <div class="input-with-clear">
+              <input 
+                type="number" 
+                id="tempInput" 
+                placeholder="e.g. 25" 
+                step="any"
+                autocomplete="off"
+                aria-describedby="inputError"
+              >
+              <button type="button" id="clearBtn" class="clear-input-btn" title="Clear input" aria-label="Clear input">&times;</button>
+            </div>
+            <span class="error-msg" id="inputError" role="alert"></span>
+          </div>
+
+          <div class="form-group flex-1">
+            <label for="sourceUnit">From Unit</label>
+            <select id="sourceUnit">
+              <option value="celsius" selected>Celsius (°C)</option>
+              <option value="fahrenheit">Fahrenheit (°F)</option>
+              <option value="kelvin">Kelvin (K)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Quick Presets -->
+        <div class="preset-section">
+          <span class="preset-label">Quick Presets:</span>
+          <div class="preset-buttons">
+            <button type="button" class="preset-btn" data-val="0" data-unit="celsius">Freezing (0°C)</button>
+            <button type="button" class="preset-btn" data-val="22" data-unit="celsius">Room Temp (22°C)</button>
+            <button type="button" class="preset-btn" data-val="37" data-unit="celsius">Body Temp (37°C)</button>
+            <button type="button" class="preset-btn" data-val="100" data-unit="celsius">Boiling (100°C)</button>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-row">
+          <button type="button" id="convertBtn" class="btn btn-primary">
+            <span>Calculate Conversion</span> &rarr;
+          </button>
+          <button type="button" id="resetBtn" class="btn btn-secondary">
+            Reset
+          </button>
+        </div>
+
+        <!-- Alert Notice for Absolute Zero / Errors -->
+        <div id="alertBox" class="alert-box hidden" role="alert"></div>
+
+        <!-- Multi-Unit Results Dashboard -->
+        <div class="results-dashboard">
+          <h2 class="results-title">Calculated Conversions</h2>
+          
+          <div class="results-grid">
+            <div class="result-tile" id="tileCelsius">
+              <span class="tile-label">Celsius</span>
+              <span class="tile-value" id="valCelsius">--</span>
+              <span class="tile-unit">°C</span>
+            </div>
+
+            <div class="result-tile" id="tileFahrenheit">
+              <span class="tile-label">Fahrenheit</span>
+              <span class="tile-value" id="valFahrenheit">--</span>
+              <span class="tile-unit">°F</span>
+            </div>
+
+            <div class="result-tile" id="tileKelvin">
+              <span class="tile-label">Kelvin</span>
+              <span class="tile-value" id="valKelvin">--</span>
+              <span class="tile-unit">K</span>
+            </div>
+          </div>
+
+          <!-- Dynamic Thermal State Indicator -->
+          <div class="state-indicator" id="stateIndicator">
+            <div class="thermometer-bar">
+              <div class="thermometer-fill" id="thermometerFill"></div>
+            </div>
+            <div class="state-text-wrap">
+              <span class="state-label">Thermal State:</span>
+              <span class="state-badge" id="stateBadge">Waiting for input...</span>
+            </div>
+          </div>
+
+          <!-- Conversion Formulas Explanation -->
+          <div class="formula-accordion">
+            <h3 class="formula-heading">Conversion Formulas Applied</h3>
+            <div class="formula-details" id="formulaText">
+              <p>• <strong>Celsius to Fahrenheit:</strong> \( °F = (°C \times \frac{9}{5}) + 32 \)</p>
+              <p>• <strong>Celsius to Kelvin:</strong> \( K = °C + 273.15 \)</p>
+              <p>• <strong>Fahrenheit to Celsius:</strong> \( °C = (°F - 32) \times \frac{5}{9} \)</p>
+              <p>• <strong>Kelvin to Celsius:</strong> \( °C = K - 273.15 \)</p>
+              <p>• <strong>Absolute Zero Boundary:</strong> \( 0\text{ K} = -273.15°\text{C} = -459.67°\text{F} \)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer Info -->
+      <footer class="card-footer">
+        <p>Oasis Infobyte (OIBSIP) Web Development Level 1 Task 3</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
