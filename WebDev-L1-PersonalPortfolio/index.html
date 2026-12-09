@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prem Sai — Software Engineer & Full-Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header class="navbar-wrapper">
+    <nav class="navbar container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-bracket">&lt;</span>Prem<span class="logo-accent">Sai</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="mobile-cta"><a href="#contact" class="btn btn-primary btn-sm">Hire Me</a></li>
+      </ul>
+
+      <div class="nav-cta-desktop">
+        <a href="#contact" class="btn btn-primary btn-sm">Get In Touch</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / Profile Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot"></span> Available for New Opportunities
+          </div>
+          <h1 class="hero-name">Hi, I'm <span class="highlight-text">Prem Sai</span></h1>
+          <h2 class="hero-role">Full-Stack Developer & Software Engineer</h2>
+          <p class="hero-bio">
+            Crafting scalable, user-centric web applications and robust distributed systems. Passionate about modern JavaScript/TypeScript architectures, clean code standards, and seamless user experiences.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Work &rarr;</a>
+            <a href="#contact" class="btn btn-outline">Let's Talk</a>
+          </div>
+          <div class="social-quick-links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="mailto:premsai@example.com" class="social-icon" title="Email">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l9.518 7.712 9.518-7.712v11.817h-19.036z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card">
+            <div class="avatar-glow"></div>
+            <div class="avatar-frame">
+              <div class="avatar-initials">PS</div>
+            </div>
+            <div class="floating-badge badge-top">
+              <span>🚀 3+ Years Coding</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span>⚡ MERN & Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="subheading">Background</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card main-about">
+            <h3>Who I Am & What I Build</h3>
+            <p>
+              I am an enthusiastic Full-Stack Developer with a deep interest in distributed systems, modern front-end engineering, and intuitive UI/UX design. I bridge technical requirements with polished user interfaces to deliver high-impact digital experiences.
+            </p>
+            <p>
+              Currently expanding my expertise across cloud infrastructure, state management, and real-time reactive architectures. When I am not coding, I contribute to developer communities, write tech write-ups, and explore cutting-edge AI developer tools.
+            </p>
+          </div>
+
+          <div class="about-stats-grid">
+            <div class="stat-card">
+              <span class="stat-digit">15+</span>
+              <span class="stat-desc">Projects Shipped</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-digit">100%</span>
+              <span class="stat-desc">Code Quality Focus</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-digit">24/7</span>
+              <span class="stat-desc">Continuous Learning</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-digit">OIBSIP</span>
+              <span class="stat-desc">Internship Track</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="subheading">Competencies</span>
+          <h2 class="section-title">Technical Skillset</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category-card">
+            <div class="category-header">
+              <span class="category-icon">🎨</span>
+              <h3>Frontend Development</h3>
+            </div>
+            <ul class="skill-tags">
+              <li>HTML5 / Semantic DOM</li>
+              <li>CSS3 / Flexbox / Grid</li>
+              <li>JavaScript (ES6+)</li>
+              <li>TypeScript</li>
+              <li>React.js</li>
+              <li>Responsive Web Design</li>
+            </ul>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="category-header">
+              <span class="category-icon">⚙️</span>
+              <h3>Backend & APIs</h3>
+            </div>
+            <ul class="skill-tags">
+              <li>Node.js / Express</li>
+              <li>Python / Flask</li>
+              <li>RESTful API Architecture</li>
+              <li>JWT Authentication</li>
+              <li>WebSockets</li>
+              <li>Serverless Functions</li>
+            </ul>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="category-header">
+              <span class="category-icon">🗄️</span>
+              <h3>Databases & Cloud</h3>
+            </div>
+            <ul class="skill-tags">
+              <li>MongoDB / Mongoose</li>
+              <li>PostgreSQL</li>
+              <li>SQLite</li>
+              <li>Redis Caching</li>
+              <li>AWS Basics / S3</li>
+              <li>Vercel / Netlify</li>
+            </ul>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="category-header">
+              <span class="category-icon">🛠️</span>
+              <h3>Tools & Methodologies</h3>
+            </div>
+            <ul class="skill-tags">
+              <li>Git & GitHub CI/CD</li>
+              <li>Postman API Testing</li>
+              <li>Docker Essentials</li>
+              <li>Linux / Bash</li>
+              <li>Agile / Scrum</li>
+              <li>Figma UI Prototyping</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="subheading">Featured Works</span>
+          <h2 class="section-title">Selected Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-preview preview-gradient-1">
+              <div class="project-preview-overlay">
+                <span class="preview-badge">Featured Web Application</span>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-tag-row">
+                <span class="pill-tag">React</span>
+                <span class="pill-tag">Node.js</span>
+                <span class="pill-tag">MongoDB</span>
+              </div>
+              <h3 class="project-heading">ShopSphere — E-Commerce Platform</h3>
+              <p class="project-summary">
+                A full-featured digital marketplace equipped with product filtering, cart state management, secure checkout simulations, and an admin inventory management dashboard.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/example/shopsphere" target="_blank" rel="noopener noreferrer" class="link-btn">
+                  <span>GitHub Repo</span> &rarr;
+                </a>
+                <a href="#projects" class="link-btn outline-btn">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-preview preview-gradient-2">
+              <div class="project-preview-overlay">
+                <span class="preview-badge">AI / ML Pipeline</span>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-tag-row">
+                <span class="pill-tag">Python</span>
+                <span class="pill-tag">NLP</span>
+                <span class="pill-tag">FastAPI</span>
+              </div>
+              <h3 class="project-heading">Product Review Sentiment Pipeline</h3>
+              <p class="project-summary">
+                An intelligent customer sentiment analytics pipeline that ingests, cleanses, and classifies consumer feedback in real time with high accuracy metrics.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/example/product-review-pipeline" target="_blank" rel="noopener noreferrer" class="link-btn">
+                  <span>GitHub Repo</span> &rarr;
+                </a>
+                <a href="#projects" class="link-btn outline-btn">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-preview preview-gradient-3">
+              <div class="project-preview-overlay">
+                <span class="preview-badge">OIBSIP Level 1</span>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-tag-row">
+                <span class="pill-tag">HTML5</span>
+                <span class="pill-tag">CSS3</span>
+                <span class="pill-tag">JavaScript</span>
+              </div>
+              <h3 class="project-heading">NovaFlow & Temperature Converter Suite</h3>
+              <p class="project-summary">
+                A comprehensive suite of interactive web utilities developed for the Oasis Infobyte SIP track, featuring responsive design, physical conversion limits, and live validation.
+              </p>
+              <div class="project-links">
+                <a href="../WebDev-L1-LandingPage/index.html" class="link-btn">
+                  <span>View Landing Page</span> &rarr;
+                </a>
+                <a href="../WebDev-L1-TemperatureConverter/index.html" class="link-btn outline-btn">View Converter</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Education Timeline -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="subheading">Career Milestones</span>
+          <h2 class="section-title">Experience & Education</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Nov 2026 — Present</span>
+              <h3 class="timeline-role">Web Development Intern</h3>
+              <h4 class="timeline-company">Oasis Infobyte (OIBSIP)</h4>
+              <p>
+                Developing end-to-end web applications following strict architectural standards, responsive styling guidelines, and version-controlled GitHub repositories.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2023 — 2027</span>
+              <h3 class="timeline-role">B.Tech in Computer Science & Engineering</h3>
+              <h4 class="timeline-company">University Engineering College</h4>
+              <p>
+                Focusing on Data Structures & Algorithms, Database Management Systems, Computer Networks, and Object-Oriented Software Design.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="subheading">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-info-card">
+            <h3>Let's Build Something Exceptional Together</h3>
+            <p>
+              Whether you have an upcoming project, an internship opportunity, or just want to connect over technology, my inbox is always open.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-icon">📧</span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:premsai@example.com" class="contact-value">premsai@example.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Hyderabad, India (Remote Available)</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon">💼</span>
+                <div>
+                  <span class="contact-label">Socials</span>
+                  <div class="contact-social-pills">
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">Your Name <span class="required">*</span></label>
+                <input type="text" id="name" name="name" placeholder="e.g. John Doe" required>
+                <span class="field-error" id="nameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="e.g. john@example.com" required>
+                <span class="field-error" id="emailError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Opportunity">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span class="required">*</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                <span class="field-error" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                Send Message &rarr;
+              </button>
+            </form>
+            <div id="formToast" class="form-toast hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Prem Sai. Built for Oasis Infobyte Student Internship Program (OIBSIP) — Web Development Track.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
